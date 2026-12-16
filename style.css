@@ -1,0 +1,223 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  color: #e5f8ed;
+  background: #020907;
+}
+
+.universe {
+  min-height: 100vh;
+  overflow: hidden;
+  position: relative;
+  text-align: center;
+  padding: 35px 18px;
+  background:
+    radial-gradient(ellipse at 50% 45%,
+    #124b36 0%, #071c15 50%, #020806 100%);
+}
+
+#stars {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.star {
+  position: absolute;
+  border-radius: 50%;
+  background: #d5ffe4;
+  box-shadow: 0 0 10px #72e9a5;
+  animation: twinkle 2s infinite alternate;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+@keyframes twinkle {
+  from {
+    opacity: .2;
+    transform: scale(.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.5);
+  }
+}
+
+header, main, footer {
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  color: #9bdbb4;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+h1 {
+  font-size: 31px;
+  font-weight: normal;
+  color: #d5f7df;
+  margin: 14px 0;
+}
+
+header p, .scene > p {
+  color: #a7c9b4;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.scene {
+  display: none;
+  min-height: 470px;
+  padding-top: 35px;
+  animation: appear .8s ease;
+}
+
+.scene.active {
+  display: block;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ROSA */
+
+#roseCanvas {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  height: 310px;
+  margin: 0 auto;
+}
+
+/* BOTONES */
+
+h2 {
+  font-weight: normal;
+  color: #c8f1d4;
+}
+
+button {
+  display: block;
+  margin: 18px auto;
+  padding: 13px 22px;
+  border: 1px solid #72bd91;
+  border-radius: 30px;
+  color: #e7fff0;
+  background: #145b3b;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(.97);
+}
+
+/* UNIVERSO */
+
+.heart {
+  font-size: 115px;
+  color: #8be5a9;
+  text-shadow: 0 0 30px #39c879;
+  animation: heartbeat 1.6s infinite;
+}
+
+@keyframes heartbeat {
+  50% {
+    transform: scale(1.12);
+  }
+}
+
+#starMessage {
+  color: #d2f5de;
+  min-height: 45px;
+  padding: 12px;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* CARTA */
+
+.envelope {
+  width: 180px;
+  height: 115px;
+  margin: 30px auto;
+  position: relative;
+  cursor: pointer;
+  background: #286b49;
+  border-radius: 5px;
+  box-shadow: 0 0 25px #1d8d58;
+}
+
+.letterIcon {
+  position: absolute;
+  top: 10px;
+  width: 100%;
+  font-size: 32px;
+}
+
+.flap {
+  position: absolute;
+  inset: 0;
+  background: #4b9867;
+  clip-path: polygon(0 0, 100% 0, 50% 65%);
+}
+
+.seal {
+  position: absolute;
+  top: 43px;
+  left: 78px;
+  color: #e0f7d8;
+  z-index: 2;
+}
+
+.letterText {
+  display: none;
+  max-width: 390px;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: left;
+  line-height: 1.8;
+  font-size: 14px;
+  color: #d9f4e1;
+  border: 1px solid #477e5c;
+  background: #0a2118;
+  border-radius: 12px;
+}
+
+.letterText.open {
+  display: block;
+  animation: appear 1s ease;
+}
+
+.letterText h3 {
+  color: #a7e9ba;
+  text-align: center;
+}
+
+.signature {
+  text-align: right;
+  color: #9de2b1;
+  font-style: italic;
+}
+
+footer {
+  margin-top: 35px;
+  padding-bottom: 15px;
+  color: #779b84;
+  font-size: 12px;
+}
