@@ -1,4 +1,3 @@
-
 const canvas = document.getElementById("roseCanvas");
 const ctx = canvas.getContext("2d");
 
@@ -181,6 +180,7 @@ requestAnimationFrame(drawRose);
 // ESTRELLAS INTERACTIVAS
 
 const stars = document.getElementById("stars");
+const starMessage = document.getElementById("starMessage");
 
 const messages = [
   "Eres una estrella especial. 💚",
@@ -199,17 +199,14 @@ for (let i = 0; i < 55; i++) {
 
   const size = 2 + Math.random() * 3;
 
-  star.style.width = size + "px";
-  star.style.height = size + "px";
+  star.style.setProperty("--size", size + "px");
   star.style.left = Math.random() * 100 + "%";
   star.style.top = Math.random() * 100 + "%";
-  star.style.animationDelay = Math.random() * 3 + "s";
 
-  star.addEventListener("click", () => {
+  star.addEventListener("click", function() {
     const index = Math.floor(Math.random() * messages.length);
 
-    document.getElementById("starMessage").textContent =
-      messages[index];
+    starMessage.textContent = messages[index];
   });
 
   stars.appendChild(star);
