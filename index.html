@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Un universo para My Yasu 💚</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="universe">
+    <div id="stars"></div>
+
+    <header>
+      <span class="eyebrow">UN DETALLE HECHO CON AMOR</span>
+      <h1>Un universo para ti</h1>
+      <p>Porque haces que mi mundo sea más bonito.</p>
+    </header>
+
+    <main>
+
+      <section id="roseScene" class="scene active">
+        <canvas id="roseCanvas"></canvas>
+
+        <h2>Para My Yoshi 💚</h2>
+        <p>Una rosa especial para alguien especial.</p>
+
+        <button onclick="showScene('universeScene')">
+          Entrar a nuestro universo ✨
+        </button>
+      </section>
+
+      <section id="universeScene" class="scene">
+        <div class="heart">♡</div>
+
+        <h2>Nuestro pequeño universo</h2>
+        <p>Toca las estrellas y descubre sus mensajes.</p>
+
+        <div id="starMessage">
+          Cada estrella guarda algo bonito...
+        </div>
+
+        <button onclick="showScene('letterScene')">
+          Tengo algo que decirte 💌
+        </button>
+
+        <button onclick="showScene('roseScene')">
+          Volver a la rosa
+        </button>
+      </section>
+
+      <section id="letterScene" class="scene">
+        <div class="envelope" onclick="openLetter()">
+          <div class="letterIcon">💚</div>
+          <div class="flap"></div>
+          <div class="seal">♥</div>
+        </div>
+
+        <h2>Una carta para ti</h2>
+        <p>Toca el sobre para descubrir tu sorpresa.</p>
+
+        <div id="letterText" class="letterText">
+          <h3>Para Mi Niño Hermoso ✨🫀</h3>
+
+          <p>
+            Quería regalarte algo diferente, algo que pudiera
+            crear especialmente para ti.
+          </p>
+
+          <p>
+            Este pequeño universo tiene una rosa, estrellas
+            y detalles que preparé con mucho amor.
+          </p>
+
+          <p>
+            Gracias por formar parte de mis recuerdos
+            y de tantos momentos especiales.
+          </p>
+
+          <p>
+            Espero que cuando veas este regalo recuerdes
+            lo importante que eres para mí.
+          </p>
+
+          <p class="signature">
+            Con mucho amor, para ti. 💚
+          </p>
+        </div>
+
+        <button onclick="showScene('universeScene')">
+          Volver a nuestro universo
+        </button>
+      </section>
+
+    </main>
+
+    <footer>
+      Hecho especialmente para ti ♡
+    </footer>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
