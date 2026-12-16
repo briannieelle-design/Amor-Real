@@ -1,4 +1,3 @@
-
 * {
   box-sizing: border-box;
 }
@@ -21,25 +20,37 @@ body {
     #124b36 0%, #071c15 50%, #020806 100%);
 }
 
+/* ESTRELLAS INTERACTIVAS */
+
 #stars {
   position: absolute;
   inset: 0;
+  z-index: 2;
   pointer-events: none;
-  z-index: 2;
-}
-
-.star {
-  z-index: 2;
 }
 
 .star {
   position: absolute;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  pointer-events: auto;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.star::before {
+  content: "";
+  width: var(--size);
+  height: var(--size);
   border-radius: 50%;
   background: #d5ffe4;
   box-shadow: 0 0 10px #72e9a5;
   animation: twinkle 2s infinite alternate;
-  pointer-events: auto;
-  cursor: pointer;
 }
 
 @keyframes twinkle {
@@ -126,6 +137,8 @@ button {
   background: #145b3b;
   font-size: 14px;
   cursor: pointer;
+  position: relative;
+  z-index: 3;
 }
 
 button:active {
